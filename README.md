@@ -1,6 +1,10 @@
 # FuyuBot-Script
 
-fuyubot 的**脚本插件宿主**：一个中间插件（`fuyubot_script`），同时托管 Python（uv）与
+> **已归档，不再支持。** FuyuBot 已取消脚本插件：Python / JS / TS 脚本插件不再开发、
+> 不再维护，本仓库只读保留作为历史记录。请改用 Rust / C / C++ / Go 编写的动态库插件，
+> 见 [FuyuBot 文档站](https://catmoecircle.github.io/FuyuBot-docs/docs/plugin/)。
+
+fuyubot 的**脚本插件宿主**（历史版本）：一个中间插件（`fuyubot_script`），同时托管 Python（uv）与
 JS/TS（bun）脚本。每个脚本是独立子进程，坏了不连累宿主；宿主只 dlopen 这一个受信任的
 dll。
 
